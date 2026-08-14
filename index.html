@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabs Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="tabs-section">
+
+        <div class="tabs-container">
+
+            <div class="tabs-header">
+                <button class="tab-btn active" data-tab="overview">
+                    Overview
+                </button>
+
+                <button class="tab-btn" data-tab="info">
+                    Info
+                </button>
+
+                <button class="tab-btn" data-tab="contact">
+                    Contact
+                </button>
+            </div>
+
+            <div class="tabs-content">
+
+                <div class="tab-content active" id="overview">
+                    <h2>Overview</h2>
+                    <p>
+                        Welcome to our website. This section provides a quick
+                        overview of our services and features.
+                    </p>
+
+                    <div class="features">
+                        <div class="feature">
+                            <span>✓</span>
+                            <div>
+                                <h3>Simple Design</h3>
+                                <p>Clean and easy-to-use interface.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <span>✓</span>
+                            <div>
+                                <h3>Responsive</h3>
+                                <p>Works smoothly on all screen sizes.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <span>✓</span>
+                            <div>
+                                <h3>Fast</h3>
+                                <p>Optimized for a smooth experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="info">
+                    <h2>Information</h2>
+                    <p>
+                        We focus on creating modern digital experiences that
+                        are simple, accessible, and enjoyable to use.
+                    </p>
+
+                    <div class="info-list">
+                        <div>
+                            <strong>Founded</strong>
+                            <span>2024</span>
+                        </div>
+
+                        <div>
+                            <strong>Projects</strong>
+                            <span>50+</span>
+                        </div>
+
+                        <div>
+                            <strong>Clients</strong>
+                            <span>30+</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="contact">
+                    <h2>Contact Us</h2>
+                    <p>
+                        Have a question? Feel free to get in touch with us.
+                    </p>
+
+                    <form class="contact-form">
+
+                        <input
+                            type="text"
+                            placeholder="Your Name"
+                            required
+                        >
+
+                        <input
+                            type="email"
+                            placeholder="Your Email"
+                            required
+                        >
+
+                        <textarea
+                            placeholder="Your Message"
+                            rows="4"
+                            required
+                        ></textarea>
+
+                        <button type="submit">
+                            Send Message
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
